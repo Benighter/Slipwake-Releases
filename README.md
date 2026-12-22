@@ -17,7 +17,7 @@ Run `Slipwake-Setup-<version>.exe`. It needs 64-bit Windows 10 or 11 and about 4
 
 The installer is not signed with a paid certificate, so Windows may say the publisher is unknown. You can compare the file's SHA-256 with the one in `latest.json` on the release page.
 
-The game checks this page when it starts and installs new versions by itself, never during a match.
+The game checks this page when it starts. When a new version is out, you choose to update now or later, and a page shows what changed. Version 1.0.0 installs new versions by itself.
 
 ## Not in this version
 
